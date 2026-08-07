@@ -1,4 +1,4 @@
-# 🧠 Teen Mental Health & Digital Lifestyle Analysis
+#  Teen Mental Health & Digital Lifestyle Analysis
 
 ### *A Research-Driven Exploratory Data Analysis on Screen Time, Sleep, and Adolescent Mental Well-Being*
 
@@ -329,7 +329,7 @@ Rather than treating EDA as a collection of plots, this notebook approaches it a
 
 ## 👨‍💻 Author
 
-**Mohit Boura**
+**Umesh Chandra**
 
 *Data Analyst • AI Data Scientist • Python | SQL | Power BI | Machine Learning*
 
